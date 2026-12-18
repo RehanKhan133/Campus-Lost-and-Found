@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "104011287663",
+    "project_id": "dhamtor-lost-found",
+    "storage_bucket": "dhamtor-lost-found.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104011287663:android:9603542b1bd4df90e5d19a",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2-eG62XrmeCai0hsn_lR2T0a-vOmSnxM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
